@@ -25,7 +25,7 @@ import (
 )
 
 const (
-	duckDBVersion = "v2.0.0"
+	duckDBVersion = "v2.0.1"
 
 	versionQuery = "SELECT version() AS V"
 	versionWant  = "V\n" + duckDBVersion + "\n"
